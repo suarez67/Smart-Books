@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pagina de Registro</title>
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body class="Pagina-Registro">
+    <div class="tarjeta">
+        <h1>Smart Books</h1>
+        <h2> Crear una cuenta</h2>
+        <form id="form-registro">
+            <div class="campo">
+                <input type="text" id="reg-usuario" required>
+                <label>Nombre de usuario</label>
+            </div>
+            <div class="campo">
+                <input type="text" id="reg-correo" required>
+                <label>Correo</label>
+            </div>
+            <div class="campo">
+                <input type="text" id="reg-password" required>
+                <label>Contraseña</label>
+            </div>
+             <input type="submit" value="Crear cuenta">
+             <div class="registrarme">
+                 <a href="index.html">volver a la pagina anterior</a>
+            </div>
+        </form>
+    </div>
+    <script src="auth.js"></script>
+</body>
+</html>

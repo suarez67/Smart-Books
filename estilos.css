@@ -1,0 +1,137 @@
+body {
+    background: linear-gradient(150deg, #25113a, #473472);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    width: 100%;
+}
+
+body.Pagina-Registro {
+    background: linear-gradient(150deg,#0B0909, #202734 );
+}
+body.Pagina-Registro .tarjeta{
+    background-color: #131B2B;
+}
+body.Pagina-Registro input {
+    background: #131B2B;
+}
+body.Pagina-Registro input {
+    background:#131B2B;
+}
+
+
+.tarjeta {
+    background-color: #111844;
+    padding: 40px 60px;
+    border-radius: 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.8);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+    min-height: 500px;
+}
+
+
+h1 {
+    color: #F5EFE3;
+    font-size: 40px;
+    font-family: 'Changa One', sans-serif;
+    margin: 0 0 8px 0;
+}
+
+h2 {
+    color: aliceblue;
+    font-size: 20px;
+    font-family: 'Patua One', sans-serif;
+    margin: 0 0 25px 0;
+}
+
+form .campo {
+    position: relative;
+    border-bottom: 2px solid #F5EFE3;
+    margin: 30px 0;
+}
+
+.campo input {
+    width: 100%;
+    height: 40px;
+    font-size: 16px;
+    font-family: 'Averia Serif Libre', serif;
+    border: none;
+    background: none;
+    outline: none;
+    color: #F5EFE3;
+}
+
+.campo label {
+    position: absolute;
+    top: 50%;
+    left: 5px;
+    color: #F5EFE3;
+    font-family:'Averia Serif Libre',serif;
+    transform: translateY(-50%);
+    font-size: 16px;
+    pointer-events: none;
+    transition: 0.4s;
+}
+
+.campo input:focus ~ label,
+.campo input:valid ~ label {
+    top: -5px;
+    color: #9D8DF1;
+    font-size: 13px;
+}
+
+.recordar {
+    margin: -10px 0 25px 5px;
+    color: #F5EFE3;
+    font-family: 'Averia Serif Libre', serif;
+    cursor: pointer;
+    text-align: left;
+    font-size: 14px;
+}
+.recordar a {
+    color:#F5EFE3;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.recordar:hover {
+    text-decoration: underline;
+    color: #F5EFE3;
+}
+
+input[type="submit"] {
+    width: 100%;
+    height: 48px;
+    border: none;
+    background: #473472;
+    border-radius: 25px;
+    font-size: 18px;
+    font-family: 'Patua One', sans-serif;
+    color: #F5EFE3;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+input[type="submit"]:hover {
+    background: #5E4596;
+}
+
+.registrarme {
+    margin: 25px 0 0 0;
+    font-size: 15px;
+    font-family: 'Averia Serif Libre', serif;
+    color: #F5EFE3;
+}
+
+.registrarme a {
+    color: #9D8DF1;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+
